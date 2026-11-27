@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Kristina
+# Kristina Berezina
 
 **Computer Science MSc Student · Exploring Data Analytics**
 
